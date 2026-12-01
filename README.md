@@ -1,5 +1,9 @@
 # EMBERWOOD — Survive the Wild
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/teknikmesintm-netizen/survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/teknikmesintm-netizen/survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 A top-down 2D survival game in a single HTML5 canvas. Vanilla JavaScript —
 no libraries, no network, no build step. It plays offline in a desktop
 browser: gather by day, build a camp before dark, eat to stay alive, and
@@ -77,3 +81,7 @@ the game starts normally.
 
 Competition `best-survival-game-20261130-2200` ("Make the best survival
 game"), $100 total, 50 paid places.
+
+---
+
+Entered on [make.fun](https://make.fun/?ref=f6fm4cn3&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards
