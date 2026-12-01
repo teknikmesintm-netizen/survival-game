@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-day.jpg",
+    "query": "?shot=day&seed=1"
+  },
+  {
+    "name": "2-build.jpg",
+    "query": "?shot=build&seed=1"
+  },
+  {
+    "name": "3-night.jpg",
+    "query": "?shot=night&seed=1"
+  },
+  {
+    "name": "4-dusk.jpg",
+    "query": "?shot=dusk&seed=1"
+  }
+]
